@@ -1,0 +1,16 @@
+{
+  "exclusions": ["Example Excluded Co"],
+  "deprioritized": [],
+  "core": [
+    {"co": "Anduril", "ats": "greenhouse", "slug": "andurilindustries", "cat": "defense"},
+    {"co": "Relativity Space", "ats": "greenhouse", "slug": "relativity", "cat": "space"},
+    {"co": "Astranis", "ats": "greenhouse", "slug": "astranis", "cat": "space"}
+  ],
+  "broad": [
+    {"co": "Zipline", "ats": "greenhouse", "slug": "flyzipline"}
+  ],
+  "workday": [
+    {"co": "Boeing", "tenant": "boeing", "wd": "wd1", "site": "EXTERNAL_CAREERS"}
+  ],
+  "smartrecruiters": ["BoschGroup"]
+}

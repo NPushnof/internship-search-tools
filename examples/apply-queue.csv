@@ -1,0 +1,6 @@
+company,role,location,term,pay,link,job_id,ATS,posted,essay_check,essay_verified,fit_note,submit_by,company_size
+Acme Aero,Mechanical Engineering Intern,Irvine CA,Summer 2027,$25/hr,https://boards.greenhouse.io/acmeaero/jobs/4000001,GH 4000001,Greenhouse,2026-12-01,none,,example row,,
+Beta Space,Propulsion Intern,Los Angeles CA,Summer 2027,,https://jobs.ashbyhq.com/betaspace/11111111-2222-3333-4444-555555555555,AS 11111111-2222-3333-4444-555555555555,Ashby,2026-12-02,essay required,,example row,,
+Gamma Motors,Manufacturing Intern,Detroit MI,Summer 2027,,https://boards.greenhouse.io/gammamotors/jobs/4000002,GH 4000002,Greenhouse,2026-12-03,none,,APPLIED 12/5 9:00 AM PT | example row,,
+Delta Robotics,Test Engineering Intern,Austin TX,Summer 2027,,https://jobs.lever.co/deltarobotics/aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee,LV aaaaaaaa,Lever,2026-12-03,none,,example row,,
+Epsilon Energy,Thermal Intern,Remote,Summer 2027,,https://boards.greenhouse.io/epsilon/jobs/4000003,GH 4000003,Greenhouse,2026-12-04,none,,example row,DROP - closed,
