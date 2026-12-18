@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+
+# real data stays local
+data/
+out/
+usage-mode.md
+seen.json
+*.csv.bak-*
+backups/
+
+# outputs
+new-postings-*.csv
+ghost-skipped-*.txt
